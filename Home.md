@@ -38,19 +38,19 @@ Ubuntu and Sans-serif
 
 Is used [```IconButton```](https://chakra-ui.com/docs/components/icon-button/usage) in several pages, the source of icons is from [```ReactIcons```](https://react-icons.github.io/react-icons/), particullary we use [```Bootstrap Icons```](https://react-icons.github.io/react-icons/icons/bs/), here is the list of icons used:
 
-Edit-Buttons: BsFillPenFill with yellow colorScheme
+**BsFillPenFill** with yellow colorScheme for edit button
 
 ![BsFillPenFill](https://github.com/PCS-Poli-USP/USPolis-Admin-Frontend/assets/109106987/3e8856d1-d11b-4274-ac4b-0b7a7d5ba43d)
 
-Delete-Buttons: BsFillTrashFill with red colorScheme
+**BsFillTrashFill** with red colorScheme for delete button
 
 ![BsFillTrashFill](https://github.com/PCS-Poli-USP/USPolis-Admin-Frontend/assets/109106987/f77d3d80-5de9-42c3-b016-65fe11e2dde2)
 
-Preferences-Buttons: BsClipboardCheck with Uspolis-Blue
+**BsClipboardCheck** with Uspolis-Blue for preferences button
 
 ![BsClipboardCheck](https://github.com/PCS-Poli-USP/USPolis-Admin-Frontend/assets/109106987/979dbd0e-f59c-4297-a5df-5cbb2b6a28e6)
 
-Allocation-Buttons: BsCalendarDateFill with teal colorScheme
+**BsCalendarDateFill** with teal colorScheme for allocation button
 
 ![BsCalendarDateFill](https://github.com/PCS-Poli-USP/USPolis-Admin-Frontend/assets/109106987/51f7e5fc-0e6c-4530-97bf-17e61bc5f182)
 
