@@ -2,6 +2,23 @@
 
 This is the documentation for the frontend of Uspolis Admin application, made in [```React```](https://react.dev)
 
+## Running
+Make sure that you have [Node.js](https://nodejs.org/en/) installed
+
+Clone the repository:
+```bash
+git clone https://github.com/PCS-Poli-USP/USPolis-Admin-Frontend.git
+```
+
+Install the dependencies:
+```bash
+npm install
+```
+
+Start the project:
+```bash
+npm start
+```
 ## Libraries
 
 The main library used is [```Chakra UI```](https://chakra-ui.com), that is a component library for React. 
