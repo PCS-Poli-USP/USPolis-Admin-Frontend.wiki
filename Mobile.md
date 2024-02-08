@@ -13,7 +13,7 @@ O aplicativo oficial da faculdade para consulta de salas de aula, matérias e ma
 ## Como Rodar o Projeto
 
 1. Certifique-se de ter uma conta na [Expo](https://expo.dev)
-2. Crie um projeto na aba "Projects" vinculado ao seu perfil
+2. Ainda na [Expo](https://expo.dev) crie um projeto na aba "Projects" vinculado ao seu perfil
 3. Baixe o aplicativo [Expo Go](https://expo.dev/client) em seu celular
 4. Clone o repositório:
     ```bash
@@ -29,7 +29,7 @@ O aplicativo oficial da faculdade para consulta de salas de aula, matérias e ma
     ```bash
     npm start
     ```
-8. Leia o QR Code que irá aparecer usando o aplicativo Expo Go ou insira manualmente a url
+8. Leia o QR Code que irá aparecer no terminal usando o aplicativo Expo Go ou insira manualmente a url
 
 > [!TIP]
 > Caso queira usar sua própria API, na pasta "src" vá para a pasta "services" e modifique a constante  ```URL_BASE ``` no arquivo api.ts
