@@ -1,4 +1,4 @@
-# USPolis Admin Backend
+# USPolis Admin Backend 🏛
 
 This is the repo for the backend of the USPolis Admin application
 
