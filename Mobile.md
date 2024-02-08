@@ -20,7 +20,7 @@ O aplicativo oficial da faculdade para consulta de salas de aula, matérias e ma
     git clone [https://github.com/seu-repositorio/uspolis.git](https://github.com/PCS-Poli-USP/USPolis-Mobile)
     cd uspolis
     ```
-5. No diretório do projeto, em app.json na linha 42 mude o projectID para o ID do projeto que você criou
+5. No diretório do projeto, em app.json na linha 42 mude o projectID (referente ao projeto do passo 2) para o ID do projeto que você criou
 6. Instale as dependências:
     ```bash
     npm install
