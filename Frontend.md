@@ -1,4 +1,4 @@
-# Uspolis Admin Frontend
+# Uspolis Admin Frontend 🏛
 
 This is the documentation for the frontend of Uspolis Admin application, made in [```React```](https://react.dev)
 
