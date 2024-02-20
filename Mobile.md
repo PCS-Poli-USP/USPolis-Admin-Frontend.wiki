@@ -13,23 +13,27 @@ O aplicativo oficial da faculdade para consulta de salas de aula, matérias e ma
 ## Como Rodar o Projeto
 
 1. Certifique-se de ter uma conta na [Expo](https://expo.dev)
-2. Ainda na [Expo](https://expo.dev) crie um projeto na aba "Projects" vinculado ao seu perfil
-3. Baixe o aplicativo [Expo Go](https://expo.dev/client) em seu celular
-4. Clone o repositório:
+2. Certifique-se de ter o [Expo CLI](https://docs.expo.dev/more/expo-cli/) instalado:
+   ```bash
+   npm install -g eas-cli
+   ```
+3. Ainda na [Expo](https://expo.dev) crie um projeto na aba "Projects" vinculado ao seu perfil
+4. Baixe o aplicativo [Expo Go](https://expo.dev/client) em seu celular
+5. Clone o repositório:
     ```bash
     git clone [https://github.com/seu-repositorio/uspolis.git](https://github.com/PCS-Poli-USP/USPolis-Mobile)
     cd uspolis
     ```
-5. No diretório do projeto, em app.json na linha 42 mude o projectID (referente ao projeto do passo 2) para o ID do projeto que você criou
-6. Instale as dependências:
+6. No diretório do projeto, em app.json na linha 42 mude o projectID (referente ao projeto do passo 2) para o ID do projeto que você criou
+7. Instale as dependências:
     ```bash
     npm install
     ```
-7. Inicie o projeto:
+8. Inicie o projeto:
     ```bash
     npm start
     ```
-8. Leia o QR Code que irá aparecer no terminal usando o aplicativo Expo Go ou insira manualmente a url
+9. Leia o QR Code que irá aparecer no terminal usando o aplicativo Expo Go ou insira manualmente a url
 
 > [!TIP]
 > Caso queira usar sua própria API, na pasta "src" vá para a pasta "services" e modifique a constante  ```URL_BASE ``` no arquivo api.ts
