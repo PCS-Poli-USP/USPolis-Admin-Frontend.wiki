@@ -22,8 +22,8 @@ npm start
 ## Libraries
 
 The main library used is [```Chakra UI```](https://chakra-ui.com), that is a component library for React. 
-For data visualization we use [```TanStack```](https://tanstack.com) library, especificaly we use a datatable madded with the [```TanStack Table```](https://tanstack.com/table/v8).
-Finally for allocation visulization, we use [```Fullcalendar```](https://fullcalendar.io) library, we use standard views and custom views.
+For data visualization we use [```TanStack```](https://tanstack.com) library, specifically is used a datatable maded with the [```TanStack Table```](https://tanstack.com/table/v8).
+Finally for allocation visualization, is used [```Fullcalendar```](https://fullcalendar.io) library, either standard views and custom views are used.
 
 <img src="https://github.com/PCS-Poli-USP/USPolis-Admin-Frontend/assets/109106987/1e93e285-6e26-454b-9102-46f350afa4ac" width="250" alt="Chakra UI Logo">
 
