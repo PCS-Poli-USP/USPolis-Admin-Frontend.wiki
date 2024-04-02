@@ -1,3 +1,2 @@
 Welcome to the USPolis-Admin-Frontend wiki!
-![Imagem](https://imgur.com/a/LnusYeT)
-![a](https://imgur.com/a/LnusYeT)
+![](https://i.imgur.com/51P1pok.png)
